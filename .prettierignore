@@ -1,0 +1,11 @@
+.husky/
+.vscode/
+.yarn/
+dist/
+coverage/
+public/assets/
+node_modules/
+android/
+ios/
+*.log
+*.lock
